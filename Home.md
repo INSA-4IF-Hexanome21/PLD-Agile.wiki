@@ -19,6 +19,6 @@ Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à 
 <h2 align="center">Languages and Tools:</h2>
 <p align="center">
   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/fr/2/2e/Java_Logo.svg" alt="java" width="80" height="80"/>
+    <img src="https://upload.wikimedia.org/wikipedia/fr/2/2e/Java_Logo.svg" alt="java" width="200" height="200"/>
   </a>
 </p>
