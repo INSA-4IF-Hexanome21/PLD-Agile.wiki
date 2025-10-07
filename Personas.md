@@ -1,6 +1,6 @@
 **P1 – Camille, Dispatcheuse (Opératrice)**
 
-<img width="4192" height="4872" alt="image" src="https://github.com/user-attachments/assets/684130cb-b63f-49da-8c3b-3d62827d9928" />
+<img width="4000" height="4000" alt="image" src="https://github.com/user-attachments/assets/684130cb-b63f-49da-8c3b-3d62827d9928" />
 
 **P2 – Yanis, Coursier**
 
