@@ -12,7 +12,7 @@ Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à 
     <img src="https://img.shields.io/badge/Technology-Java-orange" alt="Java" />
   </a>
   <a href="https://github.com/isis-3510-g24/wiki/wiki" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Methodology-Agile-brightgreen" alt="Documentation: Wiki" />
+    <img src="https://img.shields.io/badge/Methodology-Agile-brightgreen" alt="" />
   </a>
 </p>
 
