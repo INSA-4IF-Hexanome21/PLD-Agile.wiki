@@ -2,7 +2,7 @@ Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à 
 
 <h2 align="center">
   <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="150"><br>
-  Mobile Development Wiki
+  PLD Agile Backlog
 </h2>
 
 
