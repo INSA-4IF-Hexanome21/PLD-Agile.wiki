@@ -7,7 +7,7 @@ Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à 
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=isis3510-g24&label=Views%20&color=0e75b6&style=flat" alt="isis3510-g24" />
+  <img src="https://komarev.com/ghpvc/?username=INSA-4IF-Hexanome21&label=Views%20&color=0e75b6&style=flat" alt="INSA-4IF-Hexanome21" />
   <a href="https://github.com/isis-3510-g24/backend" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Backend-Firebase-orange" alt="Backend: Firebase" />
   </a>
