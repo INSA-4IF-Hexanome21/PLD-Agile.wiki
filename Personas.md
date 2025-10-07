@@ -1,22 +1,11 @@
 **P1 – Camille, Dispatcheuse (Opératrice)**
 
-* **Objectif** : intégrer rapidement les nouvelles demandes, équilibrer la charge entre coursiers, tenir les délais.
-* **Besoins** : chargement rapide de la carte XML, affectation simple d’un coursier, retour visuel clair des tournées et des heures.
-* **Douleurs** : recalculs lents, interface confuse, absence d’alertes lorsqu’une demande devient infaisable.
-* **Succès** : visibilité des itinéraires, export de tournées pour partage, historique des décisions.
+<img width="4192" height="4872" alt="image" src="https://github.com/user-attachments/assets/684130cb-b63f-49da-8c3b-3d62827d9928" />
 
 **P2 – Yanis, Coursier**
 
-* **Objectif** : suivre un itinéraire fiable, limiter les détours, respecter les créneaux et finir à l’heure.
-* **Besoins** : liste ordonnée des étapes, heures d’arrivée/départ prévues, distances estimées, éventuels avertissements.
-* **Douleurs** : informations incomplètes, recalcul tardif après nouvelle demande, surcharge de points.
-* **Succès** : tournée faisable, temps morts réduits, retour au dépôt à l’heure.
+<img width="4192" height="4872" alt="image" src="https://github.com/user-attachments/assets/5346bfd6-a0d8-42b3-b354-69f4b214e270" />
 
 **P3 – Léa, Cliente (Commerçante)**
 
-* **Objectif** : enlèvement et livraison ponctuels, visibilité de la plage de passage.
-* **Besoins** : confirmation rapide, estimations crédibles, possibilité d’annuler/modifier tôt.
-* **Douleurs** : créneau vague, retards non communiqués.
-* **Succès** : pickup respecté, livraison à l’heure, communication claire.
-
-
+<img width="4192" height="4872" alt="image" src="https://github.com/user-attachments/assets/aaf9eb2d-172c-4ba9-a8d9-7d6b76117980" />
