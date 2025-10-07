@@ -11,14 +11,8 @@ Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à 
   <a href="https://github.com/isis-3510-g24/backend" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Technology-Java-orange" alt="Java" />
   </a>
-  <a href="https://github.com/isis-3510-g24/kotlin" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Android%20App-Kotlin-blue" alt="Android App: Kotlin" />
-  </a>
-  <a href="https://github.com/isis-3510-g24/flutter" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/iOS%20App-Flutter-blueviolet" alt="iOS App: Flutter" />
-  </a>
   <a href="https://github.com/isis-3510-g24/wiki/wiki" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Documentation-Wiki-brightgreen" alt="Documentation: Wiki" />
+    <img src="https://img.shields.io/badge/Methodology-Agile-brightgreen" alt="Documentation: Wiki" />
   </a>
 </p>
 
