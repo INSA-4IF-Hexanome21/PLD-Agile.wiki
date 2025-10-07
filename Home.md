@@ -1,1 +1,1 @@
-Welcome to the PLD-Agile wiki!
+Projet : optimisation de tournées de **pickup & delivery** à vélo, avec carte chargée depuis un **fichier XML**, départ de l’**entrepôt** à **08:00**, vitesse des coursiers **15 km/h**, objectif : **minimiser l’heure d’arrivée** finale à l’entrepôt.
