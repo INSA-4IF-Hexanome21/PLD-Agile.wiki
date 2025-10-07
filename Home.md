@@ -1,4 +1,4 @@
-Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à vélo, avec carte chargée depuis un **fichier XML**, départ de l’**entrepôt** à **08:00**, vitesse des coursiers **15 km/h**, objectif : **minimiser l’heure d’arrivée** finale à l’entrepôt.
+Bienvenue dans le projet optimisation de tournées de **pickup & delivery** à vélo
 
 <h2 align="center">
   <img src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="150"><br>
