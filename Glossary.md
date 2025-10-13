@@ -4,8 +4,8 @@
 * Entrepôt (Warehouse) : intersaction de départ/arrivée de chaque tournée.
 * Coursier : agent effectuant les tournées à vélo.
 * Demande (Request) : paire Pickup (retrait) + Delivery (livraison) avec durées de service (en s ou min).
-* Pickup : lieu où le colis est pris en charge (doit être visité avant la livraison correspondante).
-* Delivery : lieu où le colis est déposé.
+* Pickup : intersection où le colis est pris en charge (doit être visité avant la livraison correspondante).
+* Delivery : intersection où le colis est déposé.
 * Tournée : séquence ordonnée de visites (entrepôt → pickups/deliveries → entrepôt) pour un coursier.
 * Fenêtre horaire (si ajoutée plus tard) : plage temporelle autorisée pour desservir un point.
 * Durée de service : temps passé sur place (chargement/déchargement) au pickup/delivery.
