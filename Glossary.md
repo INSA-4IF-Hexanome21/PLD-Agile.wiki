@@ -2,7 +2,7 @@
 * Intersection : point géolocalisé (latitude, longitude) identifié par un ID unique.
 * Tronçon (Segment) : route orientée entre deux intersections, avec nom et longueur (m).
 * Entrepôt (Warehouse) : intersaction de départ/arrivée de chaque tournée.
-* Coursier : agent effectuant les tournées à vélo.
+* Livreur : agent effectuant les tournées à vélo.
 * Demande (Request) : paire Pickup (retrait) + Delivery (livraison) avec durées de service (en s ou min).
 * Pickup : intersection où le colis est pris en charge (doit être visité avant la livraison correspondante).
 * Delivery : intersection où le colis est déposé.
