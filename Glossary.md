@@ -6,7 +6,7 @@
 * Demande (Request) : paire Pickup (retrait) + Delivery (livraison) avec durées de service (en s ou min).
 * Pickup : intersection où le colis est pris en charge (doit être visité avant la livraison correspondante).
 * Delivery : intersection où le colis est déposé.
-* **Tournée : séquence ordonnée de visites (entrepôt → pickups/deliveries → entrepôt) pour un coursier.*** ATTENTION
+* **Trajet : séquence ordonnée de visites (entrepôt → pickups/deliveries → entrepôt) pour un coursier.*** ATTENTION
 * Fenêtre horaire (si ajoutée plus tard) : plage temporelle autorisée pour desservir un point.
 * **Durée de service : temps passé sur place (chargement/déchargement) au pickup/delivery.**
 * Calculateur d’itinéraires : composant qui construit/optimise la tournée courante à chaque nouvelle demande.
