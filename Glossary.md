@@ -1,7 +1,7 @@
 * Carte (Map) : représentation du réseau urbain composé d’intersections (nœuds) et de tronçons (arêtes).
 * Intersection : point géolocalisé (latitude, longitude) identifié par un ID unique.
 * Tronçon (Segment) : route orientée entre deux intersections, avec nom et longueur (m).
-* Entrepôt (Warehouse) : adresse de départ/arrivée de chaque tournée.
+* Entrepôt (Warehouse) : intersaction de départ/arrivée de chaque tournée.
 * Coursier : agent effectuant les tournées à vélo.
 * Demande (Request) : paire Pickup (retrait) + Delivery (livraison) avec durées de service (en s ou min).
 * Pickup : lieu où le colis est pris en charge (doit être visité avant la livraison correspondante).
