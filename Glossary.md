@@ -8,7 +8,7 @@
 * Delivery : intersection où le colis est déposé.
 * **Tournée : séquence ordonnée de visites (entrepôt → pickups/deliveries → entrepôt) pour un coursier.*** ATTENTION
 * Fenêtre horaire (si ajoutée plus tard) : plage temporelle autorisée pour desservir un point.
-* Durée de service : temps passé sur place (chargement/déchargement) au pickup/delivery.
+* **Durée de service : temps passé sur place (chargement/déchargement) au pickup/delivery.**
 * Calculateur d’itinéraires : composant qui construit/optimise la tournée courante à chaque nouvelle demande.
 * Vitesse moyenne : 15 km/h (constante du système, utilisée pour estimer les temps de trajet).
 * Coût/objectif : heure d’arrivée finale à l’entrepôt (à minimiser).
