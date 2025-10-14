@@ -1,7 +1,7 @@
 * Carte : représentation du réseau urbain composé de noeuds et de tronçons.
 * Noeud : point géolocalisé (latitude, longitude) identifié par un ID unique.
-* Tronçon : route entre deux noeud, avec nom et longueur (m).
-* Site : Noeud qui sera utiliés pour le calcul d'un trajet
+* Tronçon : route entre deux noeuds, avec nom et longueur (m).
+* Site : Noeud qui sera utilisé pour le calcul d'un trajet
 * Entrepôt: Noeud de départ/arrivée de chaque trajet.
 * Livreur : agent effectuant les trajets à vélo.
 * Demande : paire Pickup (retrait) + Delivery (livraison) avec durées de service (en s ou min).
@@ -18,6 +18,6 @@
 * Sauvegarde/Chargement de tournées : export/import de trajet vers/depuis un fichier.
 * Affichage des détails : pour chaque point : adresse, heure d’arrivée, heure de départ.
 * Itération (Agile) : cycle court livrant des fonctionnalités incrémentales + documentation.
-* Graphe : Ensemble de noeuds et de tronçons organisé sous forme de liste d'adjacence7
+* Graphe : Ensemble de noeuds et de tronçons organisé sous forme de liste d'adjacence
 * Graphe Total : Graphe représentant le plan charger par l'utilisateur
 * Graphe Livraison : Sous graphe du graphe total ne conservant que les Sites utiles pour le calcul d'un plus court trajet
