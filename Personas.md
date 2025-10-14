@@ -4,8 +4,7 @@
 
 **P2 – Yanis, Livreur**
 
-<img width="707" height="827" alt="Screenshot 2025-10-07 at 11 06 32 AM" src="https://github.com/user-attachments/assets/c5a1eb57-1154-4497-8cde-7d69f3f9d964" />
-
+<img width="473" height="554" alt="Screenshot 2025-10-14 at 9 24 04 PM" src="https://github.com/user-attachments/assets/06267c3c-643a-47d8-bb23-50867c99071b" />
 
 **P3 – Léa, Cliente (Commerçante)**
 
